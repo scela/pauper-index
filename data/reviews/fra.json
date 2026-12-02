@@ -1,0 +1,1520 @@
+{
+ "set": "fra",
+ "nome": "Reality Fracture",
+ "uscita": "2026-10-02",
+ "data": "2026-12-02",
+ "set_del_gruppo": [
+  "afra",
+  "fra",
+  "frc",
+  "pfra",
+  "tfra",
+  "tfrc",
+  "yfra"
+ ],
+ "confronto_con": "2026-11-01",
+ "mazzi_ultimo_anno": 34562,
+ "nuove": [
+  [
+   "Twinned Vision",
+   320,
+   0.93
+  ],
+  [
+   "Ferocity of the Hunt",
+   20,
+   0.06
+  ],
+  [
+   "Unflinching Hortimancer",
+   20,
+   0.06
+  ],
+  [
+   "Bestial Incursion",
+   8,
+   0.02
+  ],
+  [
+   "Blessed Ghoul",
+   8,
+   0.02
+  ],
+  [
+   "No Admittance",
+   8,
+   0.02
+  ],
+  [
+   "Greenhouse Propagator",
+   6,
+   0.02
+  ],
+  [
+   "Protege's Awakening",
+   5,
+   0.01
+  ],
+  [
+   "Solve for Disappointment",
+   3,
+   0.01
+  ],
+  [
+   "Hexhaven Battalion",
+   2,
+   0.01
+  ],
+  [
+   "Something Worth Saving",
+   2,
+   0.01
+  ],
+  [
+   "Tam's Resistance",
+   2,
+   0.01
+  ],
+  [
+   "Afterthought Sentry",
+   1,
+   0.0
+  ],
+  [
+   "Campus Crier",
+   1,
+   0.0
+  ],
+  [
+   "Chandra's Emberling",
+   1,
+   0.0
+  ],
+  [
+   "Fatehold Chronologist // Peer Review",
+   1,
+   0.0
+  ],
+  [
+   "Murmuring Volume",
+   1,
+   0.0
+  ],
+  [
+   "Screeching Soulbreaker",
+   1,
+   0.0
+  ],
+  [
+   "Sphinx's Approach",
+   1,
+   0.0
+  ],
+  [
+   "Surgical Precision",
+   1,
+   0.0
+  ],
+  [
+   "Theorix Metamage // Omit Variables",
+   1,
+   0.0
+  ]
+ ],
+ "entrate": [
+  [
+   "Thought Vessel",
+   14,
+   0.04
+  ],
+  [
+   "Photosynthetic Physician",
+   12,
+   0.03
+  ],
+  [
+   "Blessed Ghoul",
+   8,
+   0.02
+  ],
+  [
+   "No Admittance",
+   8,
+   0.02
+  ],
+  [
+   "Make It So",
+   5,
+   0.01
+  ],
+  [
+   "Brass Knuckles",
+   4,
+   0.01
+  ],
+  [
+   "Blood Bairn",
+   3,
+   0.01
+  ],
+  [
+   "Boarding Action",
+   3,
+   0.01
+  ],
+  [
+   "Carrier Thrall",
+   3,
+   0.01
+  ],
+  [
+   "Cloistered Telepath",
+   3,
+   0.01
+  ],
+  [
+   "Pattern Buffer Preservation",
+   3,
+   0.01
+  ],
+  [
+   "Bonesplitter Sliver",
+   2,
+   0.01
+  ],
+  [
+   "Ferenginar",
+   2,
+   0.01
+  ],
+  [
+   "Final Frontier",
+   2,
+   0.01
+  ],
+  [
+   "Glasses of Urza",
+   2,
+   0.01
+  ],
+  [
+   "Lull",
+   2,
+   0.01
+  ],
+  [
+   "Rotting Rats",
+   2,
+   0.01
+  ],
+  [
+   "Something Worth Saving",
+   2,
+   0.01
+  ],
+  [
+   "Well-Worn Spatula",
+   2,
+   0.01
+  ],
+  [
+   "Action News Crew",
+   1,
+   0.0
+  ],
+  [
+   "Adamant Will",
+   1,
+   0.0
+  ],
+  [
+   "Adventurer's Airship",
+   1,
+   0.0
+  ],
+  [
+   "Afterthought Sentry",
+   1,
+   0.0
+  ],
+  [
+   "Archway Commons",
+   1,
+   0.0
+  ],
+  [
+   "Ashcoat Bear",
+   1,
+   0.0
+  ],
+  [
+   "Atlantean Cavalry",
+   1,
+   0.0
+  ],
+  [
+   "Aviation Pioneer",
+   1,
+   0.0
+  ],
+  [
+   "Axiom Engraver",
+   1,
+   0.0
+  ],
+  [
+   "Balduvian Bears",
+   1,
+   0.0
+  ],
+  [
+   "Behind the Mask",
+   1,
+   0.0
+  ],
+  [
+   "Benefaction of Rhonas",
+   1,
+   0.0
+  ],
+  [
+   "Blood Beckoning",
+   1,
+   0.0
+  ],
+  [
+   "Blow Your House Down",
+   1,
+   0.0
+  ],
+  [
+   "Blunt the Assault",
+   1,
+   0.0
+  ],
+  [
+   "Bonds of Faith",
+   1,
+   0.0
+  ],
+  [
+   "Bottle Golems",
+   1,
+   0.0
+  ],
+  [
+   "Boughside Wanderers",
+   1,
+   0.0
+  ],
+  [
+   "Brindle Boar",
+   1,
+   0.0
+  ],
+  [
+   "Bushmaster, Coiled Henchman",
+   1,
+   0.0
+  ],
+  [
+   "Cadaver Imp",
+   1,
+   0.0
+  ],
+  [
+   "Cerulean Wisps",
+   1,
+   0.0
+  ],
+  [
+   "Chandra's Emberling",
+   1,
+   0.0
+  ],
+  [
+   "Chronicler of Heroes",
+   1,
+   0.0
+  ],
+  [
+   "Clockwork Steed",
+   1,
+   0.0
+  ],
+  [
+   "Clot Sliver",
+   1,
+   0.0
+  ],
+  [
+   "Commencement of Festivities",
+   1,
+   0.0
+  ],
+  [
+   "Comparative Analysis",
+   1,
+   0.0
+  ],
+  [
+   "Corrosive Ooze",
+   1,
+   0.0
+  ],
+  [
+   "Crossroads Village",
+   1,
+   0.0
+  ],
+  [
+   "Dathon and Picard at El-Adrel",
+   1,
+   0.0
+  ],
+  [
+   "Deconstruct",
+   1,
+   0.0
+  ],
+  [
+   "Dimir Infiltrator",
+   1,
+   0.0
+  ],
+  [
+   "Disciple of Phenax",
+   1,
+   0.0
+  ],
+  [
+   "Disruption Protocol",
+   1,
+   0.0
+  ],
+  [
+   "Djeru's Resolve",
+   1,
+   0.0
+  ],
+  [
+   "Dominion Supervisor",
+   1,
+   0.0
+  ],
+  [
+   "Drover Grizzly",
+   1,
+   0.0
+  ],
+  [
+   "Druid's Deliverance",
+   1,
+   0.0
+  ],
+  [
+   "Dynacharge",
+   1,
+   0.0
+  ],
+  [
+   "Embolden",
+   1,
+   0.0
+  ],
+  [
+   "Erudite Wizard",
+   1,
+   0.0
+  ],
+  [
+   "Etched Familiar",
+   1,
+   0.0
+  ],
+  [
+   "Ethereal Guidance",
+   1,
+   0.0
+  ],
+  [
+   "False Peace",
+   1,
+   0.0
+  ],
+  [
+   "Fatehold Chronologist // Peer Review",
+   1,
+   0.0
+  ],
+  [
+   "Federation Field Medic",
+   1,
+   0.0
+  ],
+  [
+   "Fertile Thicket",
+   1,
+   0.0
+  ],
+  [
+   "Fireslinger",
+   1,
+   0.0
+  ],
+  [
+   "Flywheel Racer",
+   1,
+   0.0
+  ],
+  [
+   "Fog of War",
+   1,
+   0.0
+  ],
+  [
+   "Forfend",
+   1,
+   0.0
+  ],
+  [
+   "Fuel for the Cause",
+   1,
+   0.0
+  ],
+  [
+   "Gallant Citizen",
+   1,
+   0.0
+  ],
+  [
+   "Gangly Stompling",
+   1,
+   0.0
+  ],
+  [
+   "Gearbane Orangutan",
+   1,
+   0.0
+  ],
+  [
+   "Ghoulcaller's Bell",
+   1,
+   0.0
+  ],
+  [
+   "Glassworks // Shattered Yard",
+   1,
+   0.0
+  ],
+  [
+   "Goblin Glasswright // Craft with Pride",
+   1,
+   0.0
+  ],
+  [
+   "Goblin Medics",
+   1,
+   0.0
+  ],
+  [
+   "Goblin-town Flunkies",
+   1,
+   0.0
+  ],
+  [
+   "Goliath Sphinx",
+   1,
+   0.0
+  ],
+  [
+   "Grizzly Bears",
+   1,
+   0.0
+  ],
+  [
+   "Groundskeeper",
+   1,
+   0.0
+  ],
+  [
+   "Guardian of the Halls",
+   1,
+   0.0
+  ],
+  [
+   "HYDRA Troopers",
+   1,
+   0.0
+  ],
+  [
+   "Happy Hogan, Dauntless Driver",
+   1,
+   0.0
+  ],
+  [
+   "Homing Sliver",
+   1,
+   0.0
+  ],
+  [
+   "Hydraulic Helper",
+   1,
+   0.0
+  ],
+  [
+   "Infernal Caretaker",
+   1,
+   0.0
+  ],
+  [
+   "Iron Bully",
+   1,
+   0.0
+  ],
+  [
+   "Jaded Response",
+   1,
+   0.0
+  ],
+  [
+   "Kapow!",
+   1,
+   0.0
+  ],
+  [
+   "Keep Out",
+   1,
+   0.0
+  ],
+  [
+   "Kjeldoran Dead",
+   1,
+   0.0
+  ],
+  [
+   "Knighted Myr",
+   1,
+   0.0
+  ],
+  [
+   "Krosan Vorine",
+   1,
+   0.0
+  ],
+  [
+   "Lava Axe",
+   1,
+   0.0
+  ],
+  [
+   "Leaden Myr",
+   1,
+   0.0
+  ],
+  [
+   "Little Bear",
+   1,
+   0.0
+  ],
+  [
+   "Lofty Denial",
+   1,
+   0.0
+  ],
+  [
+   "Loyal Cathar // Unhallowed Cathar",
+   1,
+   0.0
+  ],
+  [
+   "Loyal Pegasus",
+   1,
+   0.0
+  ],
+  [
+   "Madcap Skills",
+   1,
+   0.0
+  ],
+  [
+   "Martyr for the Cause",
+   1,
+   0.0
+  ],
+  [
+   "Marut",
+   1,
+   0.0
+  ],
+  [
+   "Mechanical Glider",
+   1,
+   0.0
+  ],
+  [
+   "Mesa Pegasus",
+   1,
+   0.0
+  ],
+  [
+   "Mind Games",
+   1,
+   0.0
+  ],
+  [
+   "Mire's Toll",
+   1,
+   0.0
+  ],
+  [
+   "Mistvein Borderpost",
+   1,
+   0.0
+  ],
+  [
+   "Mother Bear",
+   1,
+   0.0
+  ],
+  [
+   "Multani's Decree",
+   1,
+   0.0
+  ],
+  [
+   "Murmuring Volume",
+   1,
+   0.0
+  ],
+  [
+   "Nylea's Presence",
+   1,
+   0.0
+  ],
+  [
+   "Oreplate Pangolin",
+   1,
+   0.0
+  ],
+  [
+   "Orim's Thunder",
+   1,
+   0.0
+  ],
+  [
+   "Oteclan Landmark // Oteclan Levitator",
+   1,
+   0.0
+  ],
+  [
+   "Parch",
+   1,
+   0.0
+  ],
+  [
+   "Persistent Specimen",
+   1,
+   0.0
+  ],
+  [
+   "Petalmane Baku",
+   1,
+   0.0
+  ],
+  [
+   "Phyrexian Broodlings",
+   1,
+   0.0
+  ],
+  [
+   "Phyrexian Ghoul",
+   1,
+   0.0
+  ],
+  [
+   "Plague Stinger",
+   1,
+   0.0
+  ],
+  [
+   "Prehistoric Turtlesaurus",
+   1,
+   0.0
+  ],
+  [
+   "Priest of the Haunted Edge",
+   1,
+   0.0
+  ],
+  [
+   "Prismari Campus",
+   1,
+   0.0
+  ],
+  [
+   "Prismwake Merrow",
+   1,
+   0.0
+  ],
+  [
+   "Pure Energy",
+   1,
+   0.0
+  ],
+  [
+   "Rampaging Rendhorn",
+   1,
+   0.0
+  ],
+  [
+   "Renegade Freighter",
+   1,
+   0.0
+  ],
+  [
+   "Riling Dawnbreaker // Signaling Roar",
+   1,
+   0.0
+  ],
+  [
+   "Rime Tender",
+   1,
+   0.0
+  ],
+  [
+   "Sandbenders' Storm",
+   1,
+   0.0
+  ],
+  [
+   "Searing Spear",
+   1,
+   0.0
+  ],
+  [
+   "Selfless Police Captain",
+   1,
+   0.0
+  ],
+  [
+   "Shatter the Source",
+   1,
+   0.0
+  ],
+  [
+   "Shattered Wings",
+   1,
+   0.0
+  ],
+  [
+   "Skeletal Grimace",
+   1,
+   0.0
+  ],
+  [
+   "Skoa, Embermage",
+   1,
+   0.0
+  ],
+  [
+   "Sonic Burst",
+   1,
+   0.0
+  ],
+  [
+   "Soulcage Fiend",
+   1,
+   0.0
+  ],
+  [
+   "Sphinx's Approach",
+   1,
+   0.0
+  ],
+  [
+   "Sporeback Troll",
+   1,
+   0.0
+  ],
+  [
+   "Sprout",
+   1,
+   0.0
+  ],
+  [
+   "Stalactite Dagger",
+   1,
+   0.0
+  ],
+  [
+   "Stone-Seeder Hierophant",
+   1,
+   0.0
+  ],
+  [
+   "Super Speed",
+   1,
+   0.0
+  ],
+  [
+   "Surveilling Sprite",
+   1,
+   0.0
+  ],
+  [
+   "TVA Bureaucrat",
+   1,
+   0.0
+  ],
+  [
+   "Tajuru Pathwarden",
+   1,
+   0.0
+  ],
+  [
+   "Take into Custody",
+   1,
+   0.0
+  ],
+  [
+   "Tanglesap",
+   1,
+   0.0
+  ],
+  [
+   "Tattered Mummy",
+   1,
+   0.0
+  ],
+  [
+   "Tempest Angler",
+   1,
+   0.0
+  ],
+  [
+   "Temur Tawnyback",
+   1,
+   0.0
+  ],
+  [
+   "Terrifying Presence",
+   1,
+   0.0
+  ],
+  [
+   "Test of Faith",
+   1,
+   0.0
+  ],
+  [
+   "Thalakos Seer",
+   1,
+   0.0
+  ],
+  [
+   "Theorix Metamage // Omit Variables",
+   1,
+   0.0
+  ],
+  [
+   "Thraben Sentry // Thraben Militia",
+   1,
+   0.0
+  ],
+  [
+   "Thunderbolt",
+   1,
+   0.0
+  ],
+  [
+   "Tidal Visionary",
+   1,
+   0.0
+  ],
+  [
+   "Tormenting Voice",
+   1,
+   0.0
+  ],
+  [
+   "Tranquil Path",
+   1,
+   0.0
+  ],
+  [
+   "Travel Preparations",
+   1,
+   0.0
+  ],
+  [
+   "Tribute to the Wild",
+   1,
+   0.0
+  ],
+  [
+   "Twisted Spider-Clone",
+   1,
+   0.0
+  ],
+  [
+   "Ulvenwald Bear",
+   1,
+   0.0
+  ],
+  [
+   "Unexplored Territory",
+   1,
+   0.0
+  ],
+  [
+   "Vayne's Treachery",
+   1,
+   0.0
+  ],
+  [
+   "Veinfire Borderpost",
+   1,
+   0.0
+  ],
+  [
+   "Vermin Gorger",
+   1,
+   0.0
+  ],
+  [
+   "Vibrant Cityscape",
+   1,
+   0.0
+  ],
+  [
+   "Vigean Graftmage",
+   1,
+   0.0
+  ],
+  [
+   "Void Snare",
+   1,
+   0.0
+  ],
+  [
+   "Voracious Vermin",
+   1,
+   0.0
+  ],
+  [
+   "Warg Tactics",
+   1,
+   0.0
+  ],
+  [
+   "Web Up",
+   1,
+   0.0
+  ],
+  [
+   "Whispers of the Muse",
+   1,
+   0.0
+  ],
+  [
+   "Winter Soldier, Bucky Barnes",
+   1,
+   0.0
+  ],
+  [
+   "Withdraw",
+   1,
+   0.0
+  ],
+  [
+   "Wolf Cove Villager",
+   1,
+   0.0
+  ],
+  [
+   "Zog, Triceraton Castaway",
+   1,
+   0.0
+  ],
+  [
+   "Zombie Outlander",
+   1,
+   0.0
+  ],
+  [
+   "Óin the Brave",
+   1,
+   0.0
+  ]
+ ],
+ "uscite": [
+  [
+   "+2 Mace",
+   1
+  ],
+  [
+   "Aether Chaser",
+   1
+  ],
+  [
+   "Aether Poisoner",
+   1
+  ],
+  [
+   "Aetherflame Wall",
+   1
+  ],
+  [
+   "Alexi's Cloak",
+   2
+  ],
+  [
+   "Altar of the Pantheon",
+   1
+  ],
+  [
+   "Arrest",
+   1
+  ],
+  [
+   "Artificer's Assistant",
+   1
+  ],
+  [
+   "Attended Knight",
+   1
+  ],
+  [
+   "Audacious Thief",
+   1
+  ],
+  [
+   "Balduvian Shaman",
+   1
+  ],
+  [
+   "Borrowed Grace",
+   1
+  ],
+  [
+   "Boulderborn Dragon",
+   1
+  ],
+  [
+   "Break Open",
+   1
+  ],
+  [
+   "Breath of Life",
+   1
+  ],
+  [
+   "Brightstone Ritual",
+   1
+  ],
+  [
+   "Bumbleflower's Sharepot",
+   2
+  ],
+  [
+   "Caligo Skin-Witch",
+   2
+  ],
+  [
+   "Camel",
+   1
+  ],
+  [
+   "Cateran Brute",
+   1
+  ],
+  [
+   "Cateran Persuader",
+   1
+  ],
+  [
+   "Charge Through",
+   1
+  ],
+  [
+   "Circle of Protection: Shadow",
+   1
+  ],
+  [
+   "Common Crook",
+   1
+  ],
+  [
+   "Conclave Naturalists",
+   3
+  ],
+  [
+   "Consult the Necrosages",
+   1
+  ],
+  [
+   "Dark Heart of the Wood",
+   1
+  ],
+  [
+   "Deliberate",
+   1
+  ],
+  [
+   "Deranged Assistant",
+   1
+  ],
+  [
+   "Derelict Attic // Widow's Walk",
+   1
+  ],
+  [
+   "Desert Sandstorm",
+   1
+  ],
+  [
+   "Dire Mimic",
+   1
+  ],
+  [
+   "Draconic Lore",
+   1
+  ],
+  [
+   "Dragon's Approach",
+   1
+  ],
+  [
+   "Dragon's Prey",
+   1
+  ],
+  [
+   "Eerie Gravestone",
+   1
+  ],
+  [
+   "Electrify",
+   1
+  ],
+  [
+   "Envoy of Okinec Ahau",
+   1
+  ],
+  [
+   "Exploding Borders",
+   1
+  ],
+  [
+   "False Defeat",
+   1
+  ],
+  [
+   "Falter",
+   1
+  ],
+  [
+   "Fervent Strike",
+   1
+  ],
+  [
+   "Fieldmist Borderpost",
+   1
+  ],
+  [
+   "Foreboding Fruit",
+   2
+  ],
+  [
+   "Foul-Tongue Invocation",
+   1
+  ],
+  [
+   "Frantic Strength",
+   1
+  ],
+  [
+   "Galvanize",
+   1
+  ],
+  [
+   "Giantbaiting",
+   1
+  ],
+  [
+   "Gift of Fangs",
+   1
+  ],
+  [
+   "Glyph of Reincarnation",
+   1
+  ],
+  [
+   "Grand Entryway // Elegant Rotunda",
+   1
+  ],
+  [
+   "Hangar Scrounger",
+   3
+  ],
+  [
+   "Heart-Piercer Bow",
+   1
+  ],
+  [
+   "Horseshoe Crab",
+   1
+  ],
+  [
+   "Icatian Moneychanger",
+   1
+  ],
+  [
+   "Infuse with Vitality",
+   1
+  ],
+  [
+   "Inventor's Goggles",
+   1
+  ],
+  [
+   "Jade Avenger",
+   1
+  ],
+  [
+   "Jungle Weaver",
+   1
+  ],
+  [
+   "Kami of False Hope",
+   1
+  ],
+  [
+   "Karametra's Favor",
+   1
+  ],
+  [
+   "Lightning Shrieker",
+   1
+  ],
+  [
+   "Live Fast",
+   1
+  ],
+  [
+   "Macabre Waltz",
+   1
+  ],
+  [
+   "Maggot Carrier",
+   1
+  ],
+  [
+   "Magnifying Glass",
+   1
+  ],
+  [
+   "Make Your Move",
+   1
+  ],
+  [
+   "Matca Rioters",
+   1
+  ],
+  [
+   "Mechanozoa",
+   1
+  ],
+  [
+   "Mintstrosity",
+   2
+  ],
+  [
+   "Mire's Grasp",
+   1
+  ],
+  [
+   "Navigation Orb",
+   1
+  ],
+  [
+   "Nyxborn Eidolon",
+   1
+  ],
+  [
+   "Petals of Insight",
+   11
+  ],
+  [
+   "Petrify",
+   1
+  ],
+  [
+   "Planar Incision",
+   1
+  ],
+  [
+   "Polliwallop",
+   1
+  ],
+  [
+   "Psychic Spear",
+   1
+  ],
+  [
+   "Quicksilver Dagger",
+   1
+  ],
+  [
+   "Reality Anchor",
+   1
+  ],
+  [
+   "Realmbreaker's Grasp",
+   2
+  ],
+  [
+   "Rescind",
+   2
+  ],
+  [
+   "Rootborn Defenses",
+   1
+  ],
+  [
+   "Scaled Nurturer",
+   1
+  ],
+  [
+   "Scorpion's Sting",
+   1
+  ],
+  [
+   "Scream Puff",
+   2
+  ],
+  [
+   "Shamble Back",
+   1
+  ],
+  [
+   "Shoreline Ranger",
+   1
+  ],
+  [
+   "Sigil Blessing",
+   1
+  ],
+  [
+   "Smelted Chargebug",
+   2
+  ],
+  [
+   "Snowfall",
+   1
+  ],
+  [
+   "Soltari Foot Soldier",
+   1
+  ],
+  [
+   "Sonic Assault",
+   1
+  ],
+  [
+   "Spin Out",
+   1
+  ],
+  [
+   "Steadfast Paladin",
+   1
+  ],
+  [
+   "Temporal Isolation",
+   1
+  ],
+  [
+   "Thought Courier",
+   1
+  ],
+  [
+   "Thraben Exorcism",
+   1
+  ],
+  [
+   "Thriving Grubs",
+   1
+  ],
+  [
+   "Thriving Rats",
+   1
+  ],
+  [
+   "Ticket Tortoise",
+   1
+  ],
+  [
+   "Trapfinder's Trick",
+   1
+  ],
+  [
+   "Venom's Hunger",
+   1
+  ],
+  [
+   "Venomized Cat",
+   1
+  ],
+  [
+   "Venomous Dragonfly",
+   1
+  ],
+  [
+   "War Falcon",
+   1
+  ],
+  [
+   "Westfold Rider",
+   1
+  ],
+  [
+   "Wicked Visitor",
+   1
+  ],
+  [
+   "Wild Nacatl",
+   1
+  ],
+  [
+   "Witch's Cauldron",
+   3
+  ],
+  [
+   "Write into Being",
+   1
+  ]
+ ],
+ "legalita": [],
+ "non_risolti_nuovi": [
+  "Bojuka Bog (BRC) 176",
+  "Campfire (CLB) 304",
+  "Cast Down (PLST) 2XM-79",
+  "Crypt Rats (VIS) 55",
+  "Cut Down (DMU) 89",
+  "Defile (MH1) 86",
+  "Deglamer (PLST) MOR-118",
+  "Duress (ONE) 92",
+  "Fanatical Offering (LCI) 105 *F*",
+  "Fungal Infection (PLST) DOM-94",
+  "Haunted Mire (SOC) 379",
+  "Khalni Garden (C13) 302",
+  "Lembas (LTR) 243",
+  "Moment's Peace (PLST) TD0-A80",
+  "Nihil Spellbomb (PLST) SOM-187",
+  "Rancid Earth (TOR) 78",
+  "Snuff Out (MMQ) 162",
+  "Suffocating Fumes (PLST) IKO-100",
+  "Swamp (MIR) 341",
+  "Weather the Storm (H1R) 24 *F*"
+ ]
+}

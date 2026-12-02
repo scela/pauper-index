@@ -1,5 +1,484 @@
 [
  {
+  "set": "fra",
+  "nome": "Reality Fracture",
+  "uscita": "2026-10-02",
+  "data": "2026-12-02",
+  "sommario": "21 carte del set nella lista; 185 entrate; 111 uscite.",
+  "nuove": [
+   [
+    "Twinned Vision",
+    320,
+    0.93
+   ],
+   [
+    "Ferocity of the Hunt",
+    20,
+    0.06
+   ],
+   [
+    "Unflinching Hortimancer",
+    20,
+    0.06
+   ],
+   [
+    "Bestial Incursion",
+    8,
+    0.02
+   ],
+   [
+    "Blessed Ghoul",
+    8,
+    0.02
+   ],
+   [
+    "No Admittance",
+    8,
+    0.02
+   ],
+   [
+    "Greenhouse Propagator",
+    6,
+    0.02
+   ],
+   [
+    "Protege's Awakening",
+    5,
+    0.01
+   ],
+   [
+    "Solve for Disappointment",
+    3,
+    0.01
+   ],
+   [
+    "Hexhaven Battalion",
+    2,
+    0.01
+   ],
+   [
+    "Something Worth Saving",
+    2,
+    0.01
+   ],
+   [
+    "Tam's Resistance",
+    2,
+    0.01
+   ],
+   [
+    "Afterthought Sentry",
+    1,
+    0.0
+   ],
+   [
+    "Campus Crier",
+    1,
+    0.0
+   ],
+   [
+    "Chandra's Emberling",
+    1,
+    0.0
+   ],
+   [
+    "Fatehold Chronologist // Peer Review",
+    1,
+    0.0
+   ],
+   [
+    "Murmuring Volume",
+    1,
+    0.0
+   ],
+   [
+    "Screeching Soulbreaker",
+    1,
+    0.0
+   ],
+   [
+    "Sphinx's Approach",
+    1,
+    0.0
+   ],
+   [
+    "Surgical Precision",
+    1,
+    0.0
+   ],
+   [
+    "Theorix Metamage // Omit Variables",
+    1,
+    0.0
+   ]
+  ],
+  "entrate": [
+   [
+    "Thought Vessel",
+    14,
+    0.04
+   ],
+   [
+    "Photosynthetic Physician",
+    12,
+    0.03
+   ],
+   [
+    "Blessed Ghoul",
+    8,
+    0.02
+   ],
+   [
+    "No Admittance",
+    8,
+    0.02
+   ],
+   [
+    "Make It So",
+    5,
+    0.01
+   ],
+   [
+    "Brass Knuckles",
+    4,
+    0.01
+   ],
+   [
+    "Blood Bairn",
+    3,
+    0.01
+   ],
+   [
+    "Boarding Action",
+    3,
+    0.01
+   ],
+   [
+    "Carrier Thrall",
+    3,
+    0.01
+   ],
+   [
+    "Cloistered Telepath",
+    3,
+    0.01
+   ],
+   [
+    "Pattern Buffer Preservation",
+    3,
+    0.01
+   ],
+   [
+    "Bonesplitter Sliver",
+    2,
+    0.01
+   ],
+   [
+    "Ferenginar",
+    2,
+    0.01
+   ],
+   [
+    "Final Frontier",
+    2,
+    0.01
+   ],
+   [
+    "Glasses of Urza",
+    2,
+    0.01
+   ],
+   [
+    "Lull",
+    2,
+    0.01
+   ],
+   [
+    "Rotting Rats",
+    2,
+    0.01
+   ],
+   [
+    "Something Worth Saving",
+    2,
+    0.01
+   ],
+   [
+    "Well-Worn Spatula",
+    2,
+    0.01
+   ],
+   [
+    "Action News Crew",
+    1,
+    0.0
+   ],
+   [
+    "Adamant Will",
+    1,
+    0.0
+   ],
+   [
+    "Adventurer's Airship",
+    1,
+    0.0
+   ],
+   [
+    "Afterthought Sentry",
+    1,
+    0.0
+   ],
+   [
+    "Archway Commons",
+    1,
+    0.0
+   ],
+   [
+    "Ashcoat Bear",
+    1,
+    0.0
+   ],
+   [
+    "Atlantean Cavalry",
+    1,
+    0.0
+   ],
+   [
+    "Aviation Pioneer",
+    1,
+    0.0
+   ],
+   [
+    "Axiom Engraver",
+    1,
+    0.0
+   ],
+   [
+    "Balduvian Bears",
+    1,
+    0.0
+   ],
+   [
+    "Behind the Mask",
+    1,
+    0.0
+   ],
+   [
+    "Benefaction of Rhonas",
+    1,
+    0.0
+   ],
+   [
+    "Blood Beckoning",
+    1,
+    0.0
+   ],
+   [
+    "Blow Your House Down",
+    1,
+    0.0
+   ],
+   [
+    "Blunt the Assault",
+    1,
+    0.0
+   ],
+   [
+    "Bonds of Faith",
+    1,
+    0.0
+   ],
+   [
+    "Bottle Golems",
+    1,
+    0.0
+   ],
+   [
+    "Boughside Wanderers",
+    1,
+    0.0
+   ],
+   [
+    "Brindle Boar",
+    1,
+    0.0
+   ],
+   [
+    "Bushmaster, Coiled Henchman",
+    1,
+    0.0
+   ],
+   [
+    "Cadaver Imp",
+    1,
+    0.0
+   ]
+  ],
+  "uscite": [
+   [
+    "+2 Mace",
+    1
+   ],
+   [
+    "Aether Chaser",
+    1
+   ],
+   [
+    "Aether Poisoner",
+    1
+   ],
+   [
+    "Aetherflame Wall",
+    1
+   ],
+   [
+    "Alexi's Cloak",
+    2
+   ],
+   [
+    "Altar of the Pantheon",
+    1
+   ],
+   [
+    "Arrest",
+    1
+   ],
+   [
+    "Artificer's Assistant",
+    1
+   ],
+   [
+    "Attended Knight",
+    1
+   ],
+   [
+    "Audacious Thief",
+    1
+   ],
+   [
+    "Balduvian Shaman",
+    1
+   ],
+   [
+    "Borrowed Grace",
+    1
+   ],
+   [
+    "Boulderborn Dragon",
+    1
+   ],
+   [
+    "Break Open",
+    1
+   ],
+   [
+    "Breath of Life",
+    1
+   ],
+   [
+    "Brightstone Ritual",
+    1
+   ],
+   [
+    "Bumbleflower's Sharepot",
+    2
+   ],
+   [
+    "Caligo Skin-Witch",
+    2
+   ],
+   [
+    "Camel",
+    1
+   ],
+   [
+    "Cateran Brute",
+    1
+   ],
+   [
+    "Cateran Persuader",
+    1
+   ],
+   [
+    "Charge Through",
+    1
+   ],
+   [
+    "Circle of Protection: Shadow",
+    1
+   ],
+   [
+    "Common Crook",
+    1
+   ],
+   [
+    "Conclave Naturalists",
+    3
+   ],
+   [
+    "Consult the Necrosages",
+    1
+   ],
+   [
+    "Dark Heart of the Wood",
+    1
+   ],
+   [
+    "Deliberate",
+    1
+   ],
+   [
+    "Deranged Assistant",
+    1
+   ],
+   [
+    "Derelict Attic // Widow's Walk",
+    1
+   ],
+   [
+    "Desert Sandstorm",
+    1
+   ],
+   [
+    "Dire Mimic",
+    1
+   ],
+   [
+    "Draconic Lore",
+    1
+   ],
+   [
+    "Dragon's Approach",
+    1
+   ],
+   [
+    "Dragon's Prey",
+    1
+   ],
+   [
+    "Eerie Gravestone",
+    1
+   ],
+   [
+    "Electrify",
+    1
+   ],
+   [
+    "Envoy of Okinec Ahau",
+    1
+   ],
+   [
+    "Exploding Borders",
+    1
+   ],
+   [
+    "False Defeat",
+    1
+   ]
+  ],
+  "legalita": []
+ },
+ {
   "set": "slz",
   "nome": "The Zeta Set",
   "uscita": "2026-09-02",
