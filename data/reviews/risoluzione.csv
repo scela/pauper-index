@@ -21,8 +21,8 @@ hounting misery,alias,Haunting Misery,1
 hunter's bowgun,alias,Hunter's Blowgun,1
 murmuring mistic,alias,Murmuring Mystic,1
 piroblast,alias,Pyroblast,1
-"Darval, Whose Web Protects",alt,"Spider-Man, Web-Slinger",283
-Wonderweave Aerialist,alt,Skyward Spider,131
+"Darval, Whose Web Protects",alt,"Spider-Man, Web-Slinger",284
+Wonderweave Aerialist,alt,Skyward Spider,136
 Skittering Kitten,alt,Masked Meower,114
 Leyline Weaver,alt,Spider Manifestation,86
 "Wekhdu, Midnight Hunter",alt,"Swarm, Being of Bees",55
@@ -40,18 +40,18 @@ Eldrazi Spawn Token,excluded,Eldrazi Spawn Token,1
 Food Token,excluded,Food Token,1
 Goblin,excluded,Goblin,1
 Undercity Card // The Initiative Card,excluded,Undercity Card // The Initiative Card,1
-Delver of Secrets,face,Delver of Secrets // Insectile Aberration,14864
-Tithing Blade,face,Tithing Blade // Consuming Sepulcher,5505
-Sagu Wildling,face,Sagu Wildling // Roost Seek,4552
-The Modern Age,face,The Modern Age // Vector Glider,4467
-Lunarch Veteran,face,Lunarch Veteran // Luminous Phantom,3497
-Fang Dragon,face,Fang Dragon // Forktail Sweep,851
-Stormshriek Feral,face,Stormshriek Feral // Flush Out,576
+Delver of Secrets,face,Delver of Secrets // Insectile Aberration,14925
+Tithing Blade,face,Tithing Blade // Consuming Sepulcher,5627
+Sagu Wildling,face,Sagu Wildling // Roost Seek,4770
+The Modern Age,face,The Modern Age // Vector Glider,4475
+Lunarch Veteran,face,Lunarch Veteran // Luminous Phantom,3530
+Fang Dragon,face,Fang Dragon // Forktail Sweep,872
+Stormshriek Feral,face,Stormshriek Feral // Flush Out,586
 Guardian Naga,face,Guardian Naga // Banishing Coils,435
-Pegasus Guardian,face,Pegasus Guardian // Rescue the Foal,339
+Pegasus Guardian,face,Pegasus Guardian // Rescue the Foal,340
 Loyal Cathar,face,Loyal Cathar // Unhallowed Cathar,245
-Okiba Reckoner Raid,face,Okiba Reckoner Raid // Nezumi Road Captain,227
-Elite Interceptor,face,Elite Interceptor // Rejoinder,116
+Okiba Reckoner Raid,face,Okiba Reckoner Raid // Nezumi Road Captain,228
+Elite Interceptor,face,Elite Interceptor // Rejoinder,119
 Merchant of the Vale,face,Merchant of the Vale // Haggle,58
 Faerie Guidemother,face,Faerie Guidemother // Gift of the Fae,43
 Blessed Hippogriff,face,Blessed Hippogriff // Tyr's Blessing,42
@@ -62,7 +62,7 @@ Dread Linnorm,face,Dread Linnorm // Scale Deflection,21
 "Smaug, the Great Calamity",face,"Smaug, the Great Calamity // Spew Flame",21
 Besotted Knight,face,Besotted Knight // Betroth the Beast,18
 Ecstatic Awakener,face,Ecstatic Awakener // Awoken Demon,17
-Ferocious Werefox,face,Ferocious Werefox // Guard Change,15
+Ferocious Werefox,face,Ferocious Werefox // Guard Change,16
 Merfolk Secretkeeper,face,Merfolk Secretkeeper // Venture Deeper,15
 Reaper of Night,face,Reaper of Night // Harvest Fear,12
 Ettercap,face,Ettercap // Web Shot,9
@@ -129,6 +129,7 @@ Contemplar o Multiverso,foreign,Behold the Multiverse,1
 Contemplar o multiverso,foreign,Behold the Multiverse,1
 Contradicao Arcana,foreign,Arcane Denial,1
 Crisálida Contorcida,foreign,Writhing Chrysalis,1
+Deformação de Sonho,foreign,Dream Twist,1
 Demover,foreign,Cast Down,1
 Demônio Mesmérico,foreign,Mesmeric Fiend,1
 Desejador do Bem,foreign,Wellwisher,1
@@ -163,10 +164,12 @@ Lodaçal Assombrado,foreign,Haunted Mire,1
 Lâmina da Coleta // Sepulcro Consumidor,foreign,Tithing Blade // Consuming Sepulcher,1
 Lórien Revelada,foreign,Lórien Revealed,1
 Maldição do Elemental Azul,foreign,Blue Elemental Blast,1
+Malignidade Imortal,foreign,Undying Malice,1
 Melodia Distante,foreign,Distant Melody,1
 Mistico Elfico,foreign,Elvish Mystic,1
 Momento de Eureca,foreign,Eureka Moment,1
 Montanha,foreign,Mountain,1
+Nascentes azedas,foreign,Soured Springs,1
 Neblina,foreign,Fog,1
 Oraculo do Portao Marinho,foreign,Sea Gate Oracle,1
 Paisagem Agourenta,foreign,Foreboding Landscape,1
@@ -185,6 +188,7 @@ Pântano de Bojuka,foreign,Bojuka Bog,1
 Rancor Antigo,foreign,Ancient Grudge,1
 Ratos da Cripta,foreign,Crypt Rats,1
 Reliquia de Progenitus,foreign,Relic of Progenitus,1
+Remanso funesto,foreign,Dismal Backwater,1
 Resistir à Tempestade,foreign,Weather the Storm,1
 Sacerdote de Titania,foreign,Priest of Titania,1
 Sacerdote de Titânia,foreign,Priest of Titania,1
@@ -200,10 +204,19 @@ Vendaval Glorioso,foreign,Glorious Gale,1
 Vigiar,foreign,Keep Watch,1
 Voces se Encontram numa Taverna,foreign,You Meet in a Tavern,1
 Vândalo Mascarado,foreign,Masked Vandal,1
+alagamento crônico,foreign,Chronic Flooding,1
+esculpir a mente,foreign,Mind Sculpt,1
+espião de balaustrada,foreign,Balustrade Spy,1
+fantasma de Jace,foreign,Jace's Phantasm,1
 fiera gridatempesta,foreign,Stormshriek Feral // Flush Out,1
+geist do grito,foreign,Shriekgeist,1
+guardadora de Segredos trita,foreign,Merfolk Secretkeeper // Venture Deeper,1
 guidare l assalto,foreign,Lead the Stampede,1
+ilusões paranoicas,foreign,Paranoid Delusions,1
 pugno meteorico,foreign,Suplex,1
 rosicchiare fino all osso,foreign,Gnaw to the Bone,1
+solo contaminado,foreign,Contaminated Ground,1
+terror tolariano,foreign,Tolarian Terror,1
 troll di khazad dum,foreign,Troll of Khazad-dûm,1
 vínculo vampirico,foreign,Vampiric Link,1
 Accursed Marauder (MH3) 80,fuzzy,Accursed Marauder,1

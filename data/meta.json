@@ -1,67 +1,67 @@
 {
-  "generated_at": "2026-12-05T16:26:25+00:00",
-  "last_tournament": "2026-11-29",
-  "tournaments": 7337,
-  "decks": 161610,
+  "generated_at": "2026-12-07T20:51:32+00:00",
+  "last_tournament": "2026-12-06",
+  "tournaments": 7368,
+  "decks": 163420,
   "windows": [
     {
       "days": 61,
-      "decks": 6443,
-      "tournaments": 287
+      "decks": 7749,
+      "tournaments": 296
     },
     {
       "days": 365,
-      "decks": 34562,
-      "tournaments": 1308
+      "decks": 35826,
+      "tournaments": 1322
     },
     {
       "days": 730,
-      "decks": 55694,
-      "tournaments": 2125
+      "decks": 56860,
+      "tournaments": 2142
     },
     {
       "days": null,
-      "decks": 161610,
-      "tournaments": 7337
+      "decks": 163420,
+      "tournaments": 7368
     }
   ],
-  "cards": 5169,
+  "cards": 5183,
   "scryfall": {
-    "oracle_cards": "2026-12-05T10:02:05.358+00:00",
-    "default_cards": "2026-12-05T10:06:31.469+00:00"
+    "oracle_cards": "2026-12-07T10:02:02.404+00:00",
+    "default_cards": "2026-12-07T10:06:20.596+00:00"
   },
   "source": {
-    "commit": "e96a1ce0bdc6eef1cb18275a7350940282a91f24",
-    "commit_date": "2026-11-30T15:41:41+01:00",
+    "commit": "93de9ec32dfb3bb0d7fa8564f669c089876ea239",
+    "commit_date": "2026-12-07T12:18:48+01:00",
     "url": "https://github.com/Jiliac/MTGODecklistCache.git",
     "status": "ok",
-    "days_since_last_tournament": 6
+    "days_since_last_tournament": 1
   },
   "dedup": {
     "before": {
-      "tournaments": 8880,
-      "decks": 213242,
+      "tournaments": 8911,
+      "decks": 215052,
       "tornei_senza_mazzi": 0
     },
     "after": {
-      "tournaments": 7337,
-      "decks": 161610
+      "tournaments": 7368,
+      "decks": 163420
     }
   },
   "resolution": {
-    "distinct_names": 5426,
+    "distinct_names": 5458,
     "methods": {
       "alias": 22,
       "alt": 15,
-      "exact": 5179,
+      "exact": 5192,
       "excluded": 4,
       "face": 58,
-      "foreign": 108,
+      "foreign": 121,
       "fuzzy": 12,
-      "unresolved": 28
+      "unresolved": 34
     },
-    "unresolved_occurrences": 28,
-    "occurrences": 4039693,
-    "unresolved_pct": 0.0007
+    "unresolved_occurrences": 34,
+    "occurrences": 4085521,
+    "unresolved_pct": 0.0008
   }
 }

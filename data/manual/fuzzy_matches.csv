@@ -3,6 +3,7 @@ Accursed Marauder (MH3) 80,fuzzy,accettato,Accursed Marauder,d8ad23a1-0b43-48ea-
 Adiamento,foreign,accettato,Respite,46137f00-f7f5-430a-857c-ff2dbf2d2579,2026-10-05
 afogar as mágoas,fuzzy,scartato: troppo diverso,Drown in Sorrow,5c93ec85-f87f-4121-9fbf-61fd598d1e65,2026-10-05
 Afogar em Mágoas,foreign,accettato,Drown in Sorrow,5c93ec85-f87f-4121-9fbf-61fd598d1e65,2026-10-05
+alagamento crônico,foreign,accettato,Chronic Flooding,474db5db-914e-474d-b0c2-7987d5986dc3,2026-12-07
 Amuleto de Thraben,foreign,accettato,Thraben Charm,7eccd10d-f224-4467-af25-f2b768993f9f,2026-10-05
 Anular,foreign,accettato,Annul,d08e9784-75f7-4164-ac48-d06160f8c56b,2026-10-05
 Apagador de Jace,foreign,accettato,Jace's Erasure,bb7c069b-8d3f-4ba2-874b-8ec575fd6dd4,2026-10-05
@@ -33,11 +34,13 @@ Crisálida Contorcida,foreign,accettato,Writhing Chrysalis,d27bebc9-348d-4b8e-81
 Crypt Rats (VIS) 55,fuzzy,scartato: troppo diverso,Crypt Rats,104095ed-55e3-408e-bf70-4fe06bb16d2f,2026-11-10
 Cut Down (DMU) 89,fuzzy,non trovato,,,2026-11-10
 Defile (MH1) 86,fuzzy,non trovato,,,2026-11-10
+Deformação de Sonho,foreign,accettato,Dream Twist,d569d969-ce39-4314-b5f0-76b45f5c4c7f,2026-12-07
 Deglamer (PLST) MOR-118,fuzzy,non trovato,,,2026-11-10
 Demônio Mesmérico,foreign,accettato,Mesmeric Fiend,fb46b300-8a39-40d2-8bc7-31b90c822e22,2026-10-05
 Demover,foreign,accettato,Cast Down,cdaab6b0-1a2d-4809-8e6b-56013acd8f78,2026-10-05
 Desejador do Bem,foreign,accettato,Wellwisher,c3b1b7bd-cff8-4275-b6d3-868f4e4b2cc0,2026-10-05
 Desolacao Fumegante,foreign,accettato,Ash Barrens,58257464-278e-45fa-8e0b-bcd9a7500bc1,2026-10-05
+deveria of secrets,fuzzy,non trovato,,,2026-12-07
 Dignitario Corno-de-Pedra,foreign,accettato,Stonehorn Dignitary,65368569-68bf-4498-9979-d2935942ca49,2026-10-05
 Drown in Sorrow (2XM) 91,fuzzy,accettato,Drown in Sorrow,5c93ec85-f87f-4121-9fbf-61fd598d1e65,2026-11-10
 Duress (ONE) 92,fuzzy,non trovato,,,2026-11-10
@@ -49,6 +52,8 @@ Encontro de Mentes,foreign,accettato,Meeting of Minds,3b91dc3e-46ef-4a68-829f-ef
 Enredar,fuzzy,scartato: nessuna printing common,Snag,feb5e9a9-500a-4f20-881d-c97d052953ce,2026-10-05
 Ent Generoso,foreign,accettato,Generous Ent,b6859c7a-4c4d-4652-938f-ecedce29d506,2026-10-05
 Envolver,foreign,accettato,Envelop,30062dd0-c049-4872-8011-8b4810a3fa26,2026-10-05
+esculpir a mente,foreign,accettato,Mind Sculpt,4d8592d7-2e36-4a7a-be9e-7c8f512d5f62,2026-12-07
+espião de balaustrada,foreign,accettato,Balustrade Spy,39b4a47a-df51-4bd9-9a20-43ac80a5d352,2026-12-07
 Espiral de Crescimento,foreign,accettato,Growth Spiral,34bcc217-dd91-45a0-90d7-a94d02f1f317,2026-10-05
 Estalo,foreign,accettato,Snap,ac914d98-221e-426c-8a50-342896b15f9e,2026-10-05
 Estrondo Malevolo,foreign,accettato,Malevolent Rumble,d30d8968-ec24-4155-97e2-28efd52c8810,2026-10-05
@@ -61,6 +66,7 @@ Fada Macabra,foreign,accettato,Faerie Macabre,c7d8beb6-472c-4758-9876-e8cbf98f4f
 Faerie Macabre (MB2) 42,fuzzy,accettato,Faerie Macabre,c7d8beb6-472c-4758-9876-e8cbf98f4f72,2026-11-10
 Familiar de Sunscape,foreign,accettato,Sunscape Familiar,615603bb-3899-4419-9444-e4b64c94a438,2026-10-05
 Fanatical Offering (LCI) 105 *F*,fuzzy,scartato: troppo diverso,Fanatical Offering,3e5402bf-ce7b-4c23-9333-0acdcf349caf,2026-11-10
+fantasma de Jace,foreign,accettato,Jace's Phantasm,ab56df8f-0ba3-4d66-bde2-4c9b4acf07e5,2026-12-07
 Fazenda de Podridão Golgari,foreign,accettato,Golgari Rot Farm,1b301478-b14f-4ef8-94e6-9647d582eabe,2026-10-05
 Fiel do Farao-Deus,foreign,accettato,God-Pharaoh's Faithful,3f86e6c6-fca5-43e9-88cc-4546cdd5f0ec,2026-10-05
 fiera gridatempesta,foreign,accettato,Stormshriek Feral // Flush Out,e24916ff-7566-4f27-8e31-732311a4a88c,2026-10-05
@@ -72,17 +78,22 @@ Fogueira,foreign,accettato,Campfire,011ff7a5-6bce-4784-a19b-e74f7b49b8f1,2026-10
 Fonte Icorídia,foreign,accettato,Ichor Wellspring,5b5ef43b-13fd-4461-8d2d-18be65e9a790,2026-10-05
 Food Token,fuzzy,non trovato,,,2026-10-05
 Fungal Infection (PLST) DOM-94,fuzzy,scartato: troppo diverso,Fungal Infection,04a8858e-9033-403e-9346-5a2ad1bdf680,2026-11-10
+geist do grito,foreign,accettato,Shriekgeist,e8dd4341-e7e5-49f7-b173-e4c3195e3334,2026-12-07
 gigante lothleth,fuzzy,non trovato,,,2026-10-05
 Golgari Rot Farm (C18) 249,fuzzy,accettato,Golgari Rot Farm,1b301478-b14f-4ef8-94e6-9647d582eabe,2026-11-10
+guardadora de Segredos trita,foreign,accettato,Merfolk Secretkeeper // Venture Deeper,4f5096d4-bbb5-4a48-9dd0-9dabdd2ac125,2026-12-07
 Guiar o Estouro,foreign,accettato,Lead the Stampede,ea91be73-40f5-461a-bb39-d60216829a53,2026-10-05
 guidare l assalto,foreign,accettato,Lead the Stampede,ea91be73-40f5-461a-bb39-d60216829a53,2026-10-05
+habitante ds travessa dos sabios,fuzzy,non trovato,,,2026-12-07
 Haunted Mire (SOC) 379,fuzzy,scartato: troppo diverso,Haunted Mire,b0b58a03-462c-4964-97c7-42bc777ec23e,2026-11-10
 Heritage Reclamation (TDM) 145,fuzzy,accettato,Heritage Reclamation,09955b4b-6052-4c27-8b63-9548482b3c5c,2026-11-10
 Hidra Nyxnata,foreign,accettato,Nyxborn Hydra,4d1b655f-05b8-4b82-9cb9-67660f570a9b,2026-10-05
 Ichor Wellspring (BRR) 21,fuzzy,accettato,Ichor Wellspring,5b5ef43b-13fd-4461-8d2d-18be65e9a790,2026-11-10
 Ilha,foreign,accettato,Island,b2c6aa39-2d2a-459c-a555-fb48ba993373,2026-10-05
 Ilha (#295),fuzzy,non trovato,,,2026-10-05
+ilhas,fuzzy,non trovato,,,2026-12-07
 Ilhota Emaranhada,foreign,accettato,Tangled Islet,4b1f68a2-b606-4c64-bd44-a9714808316d,2026-10-05
+ilusões paranoicas,foreign,accettato,Paranoid Delusions,129cec2c-fc1b-4ce6-98f2-2123e4dbd1ae,2026-12-07
 Jardim de Khalni,foreign,accettato,Khalni Garden,b2d5ba45-8674-4428-89db-c2bbbf0bf5c5,2026-10-05
 Khalni Garden (C13) 302,fuzzy,scartato: troppo diverso,Khalni Garden,b2d5ba45-8674-4428-89db-c2bbbf0bf5c5,2026-11-10
 Lâmina da Coleta // Sepulcro Consumidor,foreign,accettato,Tithing Blade // Consuming Sepulcher,883a4180-9ede-4249-a4b8-3a29c998fb63,2026-10-05
@@ -93,12 +104,15 @@ Lodaçal Assombrado,foreign,accettato,Haunted Mire,b0b58a03-462c-4964-97c7-42bc7
 Lodacal Mortuario,foreign,accettato,Mortuary Mire,1b3fb20a-e090-4286-9c03-6b71c27c45be,2026-10-05
 Lórien Revelada,foreign,accettato,Lórien Revealed,66f28905-c7fc-4ada-8fa0-199626d9bedb,2026-10-05
 Maldição do Elemental Azul,foreign,accettato,Blue Elemental Blast,65e1558c-6b09-4ddc-b520-f19f4fb972af,2026-10-05
+Malignidade Imortal,foreign,accettato,Undying Malice,8b061702-1bc3-45aa-a758-446b25034801,2026-12-07
 Melodia Distante,foreign,accettato,Distant Melody,ac6c5852-71c7-4f19-8c87-ccb345052862,2026-10-05
 Mistico dos Murmurios,foreign,accettato,Murmuring Mystic,dcd4da46-5438-4454-8b1b-43ca51bda1f9,2026-10-05
 Mistico Elfico,foreign,accettato,Elvish Mystic,3f3b2c10-21f8-4e13-be83-4ef3fa36e123,2026-10-05
 Moment's Peace (PLST) TD0-A80,fuzzy,non trovato,,,2026-11-10
 Momento de Eureca,foreign,accettato,Eureka Moment,0e2c11b2-d95f-4402-9a4a-afd3f7ffb8be,2026-10-05
+monstro da Jurisdição six,fuzzy,scartato: troppo diverso,Wight of Precinct Six,6397c046-4c59-4f0b-9b44-2a804eb95edf,2026-12-07
 Montanha,foreign,accettato,Mountain,a3fb7228-e76b-4e96-a40e-20b5fed75685,2026-10-05
+Nascentes azedas,foreign,accettato,Soured Springs,e579edd7-4f6c-4f22-a72f-0a20d7a698a2,2026-12-07
 Neblina,foreign,accettato,Fog,27e9db49-7af7-4bef-ad4c-bf5dfb92030d,2026-10-05
 Nihil Spellbomb (PLST) SOM-187,fuzzy,non trovato,,,2026-11-10
 Oraculo do Portao Marinho,foreign,accettato,Sea Gate Oracle,b333c194-d285-4dfb-984c-57b7e88393af,2026-10-05
@@ -107,11 +121,13 @@ Paisagem Contaminada,foreign,accettato,Contaminated Landscape,28196fd9-00c9-4cd0
 Paisagem Distorcida,fuzzy,scartato: troppo diverso,Twisted Landscape,db659cae-2078-423e-a6ed-63898dbab87f,2026-10-05
 Palavras de Sabedoria,foreign,accettato,Words of Wisdom,cff1b9bb-2a4c-4522-94a4-a674f942e376,2026-10-05
 Pântano de Bojuka,foreign,accettato,Bojuka Bog,04b7362d-0490-4cb0-b5d7-2a7732f659ce,2026-10-05
+pantanos,fuzzy,non trovato,,,2026-12-07
 Patrulheiro Quirion,foreign,accettato,Quirion Ranger,3ecaefc8-ead2-47a3-a7ea-b030faab65a7,2026-10-05
 Patrulheiros Betulíneos,foreign,accettato,Birchlore Rangers,667c5676-7a18-4fa9-b965-b26797538e23,2026-10-05
 Paz Momentanea,foreign,accettato,Moment's Peace,b6d22228-a45e-4296-9ae2-1649e04b1c53,2026-10-05
 Percepção do Eviscerado,fuzzy,scartato: troppo diverso,Eviscerator's Insight,81a398ee-e534-43b7-88fe-45155d6aba3a,2026-10-05
 Planicie,foreign,accettato,Plains,bc71ebf6-2056-41f7-be35-b2e5c34afa99,2026-10-05
+planos furtados,fuzzy,non trovato,,,2026-12-07
 Po ao Po,foreign,accettato,Dust to Dust,b17eb586-0272-4d02-be75-de06ea044b6f,2026-10-05
 Preordenar,foreign,accettato,Preordain,ac641490-ca14-48d7-8cc4-b69ce984befa,2026-10-05
 Proibir - Impedir,fuzzy,non trovato,,,2026-10-05
@@ -121,6 +137,7 @@ Rancid Earth (TOR) 78,fuzzy,scartato: troppo diverso,Rancid Earth,c1972a20-5308-
 Rancor Antigo,foreign,accettato,Ancient Grudge,306593b0-6ea8-476f-a3f2-e17876c1bab4,2026-10-05
 Ratos da Cripta,foreign,accettato,Crypt Rats,104095ed-55e3-408e-bf70-4fe06bb16d2f,2026-10-05
 Reliquia de Progenitus,foreign,accettato,Relic of Progenitus,6a9c3401-570c-41cb-a605-75dfa57d6ab7,2026-10-05
+Remanso funesto,foreign,accettato,Dismal Backwater,865a2194-fca0-446e-aae3-ca475cd66e00,2026-12-07
 Resistir à Tempestade,foreign,accettato,Weather the Storm,3a091f7b-efc9-4aaa-9da8-157ef8099a36,2026-10-05
 rosicchiare fino all osso,foreign,accettato,Gnaw to the Bone,7b92ac54-3883-48cf-b01e-be9797dc1649,2026-10-05
 Sacerdote de Titânia,foreign,accettato,Priest of Titania,3a198a16-17b9-481e-b516-5bc945c7e247,2026-10-05
@@ -129,10 +146,12 @@ selvaggide di sangue,fuzzy,non trovato,,,2026-10-05
 Sentinela da Jaspera,foreign,accettato,Jaspera Sentinel,e2f98813-4f39-4135-b05b-407e9eb797f6,2026-10-05
 Sentinela Leal,foreign,accettato,Loyal Sentry,54b1a496-1f8e-4581-8260-bad57b25c6e3,2026-10-05
 Snuff Out (MMQ) 162,fuzzy,non trovato,,,2026-11-10
+solo contaminado,foreign,accettato,Contaminated Ground,55e04860-f4f5-445b-81f2-b500fa9b456a,2026-12-07
 Spinning Darkness (WTH) 81,fuzzy,accettato,Spinning Darkness,69eeee95-cc69-41d1-833b-8895ef72df82,2026-11-10
 Suffocating Fumes (PLST) IKO-100,fuzzy,scartato: troppo diverso,Suffocating Fumes,80c7b1b4-4e37-4aef-9432-d629d71b7045,2026-11-10
 Swamp (MIR) 341,fuzzy,non trovato,,,2026-11-10
 Tempestade Cerebral,foreign,accettato,Brainstorm,36cd2364-d113-47d1-b2c4-b088d9eb88dd,2026-10-05
+terror tolariano,foreign,accettato,Tolarian Terror,b9d0f2e1-62c2-44fd-ad38-471daf17bb0a,2026-12-07
 Trasgo Encrenqueiro,foreign,accettato,Troublemaker Ouphe,16cdba97-73cf-44ba-9d64-f27009b829f8,2026-10-05
 Trol de Khazad-dûm,foreign,accettato,Troll of Khazad-dûm,222fd9fc-7af4-4269-bbb9-cd7b8ac029bd,2026-10-05
 troll di khazad dum,foreign,accettato,Troll of Khazad-dûm,222fd9fc-7af4-4269-bbb9-cd7b8ac029bd,2026-10-05
