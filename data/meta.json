@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:36:32+00:00",
+  "generated_at": "2026-12-12T23:11:14+00:00",
   "last_tournament": "2026-12-06",
   "tournaments": 7368,
   "decks": 163420,
@@ -27,8 +27,8 @@
   ],
   "cards": 5183,
   "scryfall": {
-    "oracle_cards": "2026-12-11T22:01:57.523+00:00",
-    "default_cards": "2026-12-11T22:06:38.781+00:00"
+    "oracle_cards": "2026-12-12T22:02:43.775+00:00",
+    "default_cards": "2026-12-12T22:06:27.281+00:00"
   },
   "source": {
     "commit": "93de9ec32dfb3bb0d7fa8564f669c089876ea239",
