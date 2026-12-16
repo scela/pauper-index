@@ -1,12 +1,12 @@
 {
   "prima": {
-    "tournaments": 8911,
-    "decks": 215052,
+    "tournaments": 8943,
+    "decks": 215717,
     "tornei_senza_mazzi": 0
   },
   "dopo": {
-    "tournaments": 7368,
-    "decks": 163420
+    "tournaments": 7400,
+    "decks": 164085
   },
   "regola1_file_identici": [
     {
