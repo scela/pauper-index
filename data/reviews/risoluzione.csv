@@ -21,7 +21,7 @@ hounting misery,alias,Haunting Misery,1
 hunter's bowgun,alias,Hunter's Blowgun,1
 murmuring mistic,alias,Murmuring Mystic,1
 piroblast,alias,Pyroblast,1
-"Darval, Whose Web Protects",alt,"Spider-Man, Web-Slinger",287
+"Darval, Whose Web Protects",alt,"Spider-Man, Web-Slinger",289
 Wonderweave Aerialist,alt,Skyward Spider,137
 Skittering Kitten,alt,Masked Meower,114
 Leyline Weaver,alt,Spider Manifestation,86
@@ -40,29 +40,29 @@ Eldrazi Spawn Token,excluded,Eldrazi Spawn Token,1
 Food Token,excluded,Food Token,1
 Goblin,excluded,Goblin,1
 Undercity Card // The Initiative Card,excluded,Undercity Card // The Initiative Card,1
-Delver of Secrets,face,Delver of Secrets // Insectile Aberration,14959
-Tithing Blade,face,Tithing Blade // Consuming Sepulcher,5666
-Sagu Wildling,face,Sagu Wildling // Roost Seek,4847
-The Modern Age,face,The Modern Age // Vector Glider,4480
-Lunarch Veteran,face,Lunarch Veteran // Luminous Phantom,3539
-Fang Dragon,face,Fang Dragon // Forktail Sweep,879
-Stormshriek Feral,face,Stormshriek Feral // Flush Out,591
+Delver of Secrets,face,Delver of Secrets // Insectile Aberration,14977
+Tithing Blade,face,Tithing Blade // Consuming Sepulcher,5726
+Sagu Wildling,face,Sagu Wildling // Roost Seek,4930
+The Modern Age,face,The Modern Age // Vector Glider,4483
+Lunarch Veteran,face,Lunarch Veteran // Luminous Phantom,3548
+Fang Dragon,face,Fang Dragon // Forktail Sweep,890
+Stormshriek Feral,face,Stormshriek Feral // Flush Out,595
 Guardian Naga,face,Guardian Naga // Banishing Coils,435
 Pegasus Guardian,face,Pegasus Guardian // Rescue the Foal,340
 Loyal Cathar,face,Loyal Cathar // Unhallowed Cathar,245
-Okiba Reckoner Raid,face,Okiba Reckoner Raid // Nezumi Road Captain,228
+Okiba Reckoner Raid,face,Okiba Reckoner Raid // Nezumi Road Captain,230
 Elite Interceptor,face,Elite Interceptor // Rejoinder,125
-Merchant of the Vale,face,Merchant of the Vale // Haggle,58
-Faerie Guidemother,face,Faerie Guidemother // Gift of the Fae,43
-Blessed Hippogriff,face,Blessed Hippogriff // Tyr's Blessing,42
+Merchant of the Vale,face,Merchant of the Vale // Haggle,59
+Blessed Hippogriff,face,Blessed Hippogriff // Tyr's Blessing,44
+Faerie Guidemother,face,Faerie Guidemother // Gift of the Fae,44
 Rimrock Knight,face,Rimrock Knight // Boulder Rush,42
 Dirgur Island Dragon,face,Dirgur Island Dragon // Skimming Strike,25
+"Smaug, the Great Calamity",face,"Smaug, the Great Calamity // Spew Flame",23
 Sword Coast Serpent,face,Sword Coast Serpent // Capsizing Wave,23
 Dread Linnorm,face,Dread Linnorm // Scale Deflection,22
-"Smaug, the Great Calamity",face,"Smaug, the Great Calamity // Spew Flame",21
 Besotted Knight,face,Besotted Knight // Betroth the Beast,18
 Ecstatic Awakener,face,Ecstatic Awakener // Awoken Demon,17
-Ferocious Werefox,face,Ferocious Werefox // Guard Change,16
+Ferocious Werefox,face,Ferocious Werefox // Guard Change,17
 Merfolk Secretkeeper,face,Merfolk Secretkeeper // Venture Deeper,15
 Reaper of Night,face,Reaper of Night // Harvest Fear,12
 Ettercap,face,Ettercap // Web Shot,9
@@ -196,6 +196,7 @@ Saqueador Amaldiçoado,foreign,Accursed Marauder,1
 Sentinela Leal,foreign,Loyal Sentry,1
 Sentinela da Jaspera,foreign,Jaspera Sentinel,1
 Tempestade Cerebral,foreign,Brainstorm,1
+Tragico scivolone,foreign,Tragic Slip,1
 Trasgo Encrenqueiro,foreign,Troublemaker Ouphe,1
 Trol de Khazad-dûm,foreign,Troll of Khazad-dûm,1
 Vaga-Pensador,foreign,Mulldrifter,1
