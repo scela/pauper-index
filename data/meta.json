@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:54:59+00:00",
+  "generated_at": "2026-12-25T14:51:58+00:00",
   "last_tournament": "2026-12-20",
   "tournaments": 7435,
   "decks": 164790,
@@ -27,15 +27,15 @@
   ],
   "cards": 5207,
   "scryfall": {
-    "oracle_cards": "2026-12-24T10:02:08.065+00:00",
-    "default_cards": "2026-12-24T10:06:34.522+00:00"
+    "oracle_cards": "2026-12-25T10:02:03.332+00:00",
+    "default_cards": "2026-12-25T10:06:28.825+00:00"
   },
   "source": {
     "commit": "eb7b10e831c112fb85165b2f1c1d973307621c9c",
     "commit_date": "2026-12-21T15:42:15+01:00",
     "url": "https://github.com/Jiliac/MTGODecklistCache.git",
     "status": "ok",
-    "days_since_last_tournament": 4
+    "days_since_last_tournament": 5
   },
   "dedup": {
     "before": {
